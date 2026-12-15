@@ -7,7 +7,7 @@ Caso de estudio Nexo Abastecimiento & Compras C.A. (Proyecto académico)
 ---
 
 ## 🌐 Sitio Web en Vivo (Unidad 2)
-👉 [Ver sitio web corporativo publicado](https://github.com/nicolemaldonado857-coder/nexo-abastecimiento-web)
+👉 [Ver sitio web corporativo publicado](https://github.com/nicolemaldonado857-coder/nexo-abastecimiento-web/)
 
 ### Estructura del sitio web
  [`index.html`](.index.html) – Página principal (perfil corporativo, áreas de gestión, ciclo de compras y portales fiscales).
