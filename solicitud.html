@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de solicitud de crédito comercial y registro de clientes corporativos de Nexo Abastecimiento & Compras C.A.">
+    <meta name="author" content="Nicole Maldonado">
+
+    <title>Solicitud de Crédito | Nexo Abastecimiento & Compras C.A.</title>
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="inicio">
+
+    <!-- Encabezado y navegación -->
+    <header>
+        <div class="marca">
+            <h1>Nexo Abastecimiento & Compras</h1>
+            <span>Gestión Estratégica de Suministros C.A.</span>
+        </div>
+        <nav aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#areas">Áreas</a></li>
+                <li><a href="index.html#ciclo">Ciclo de Compras</a></li>
+                <li><a href="index.html#normativa">Portales</a></li>
+                <li><a href="proveedores.html">Proveedores</a></li>
+                <li><a href="solicitud.html" class="activo">Crédito</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Presentación -->
+    <section class="banner">
+        <div class="banner-contenido">
+            <span class="etiqueta-seccion">Gestión Comercial</span>
+            <h2>Solicitud de Crédito y Registro de Clientes</h2>
+            <p>
+                Complete los datos fiscales y financieros de su organización para iniciar el
+                análisis de línea de crédito comercial y condiciones de abastecimiento.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Columna izquierda: Formulario -->
+        <div class="contenido-principal">
+            <section id="formulario-credito">
+                <span class="etiqueta-seccion">Formulario de Evaluación</span>
+                <h3>Planilla de Solicitud</h3>
+                <p>Los campos marcados con (*) son obligatorios para procesar el análisis administrativo.</p>
+
+                <form id="formSolicitud" class="formulario-corporativo" action="#" method="post">
+
+                    <!-- Bloque 1: Datos de la empresa -->
+                    <fieldset>
+                        <legend>Datos de la Organización</legend>
+
+                        <div class="fila-doble">
+                            <div class="campo">
+                                <label for="razonSocial">Razón Social *</label>
+                                <input type="text" id="razonSocial" name="razonSocial" required minlength="3" maxlength="100" placeholder="Ej. Distribuidora Central C.A.">
+                            </div>
+
+                            <div class="campo">
+                                <label for="rif">RIF *</label>
+                                <input type="text" id="rif" name="rif" required pattern="[JGVEPjgvep]-[0-9]{8}-[0-9]" title="Formato válido: J-12345678-9" placeholder="J-12345678-9">
+                            </div>
+                        </div>
+
+                        <div class="fila-doble">
+                            <div class="campo">
+                                <label for="tipoContribuyente">Tipo de Contribuyente *</label>
+                                <select id="tipoContribuyente" name="tipoContribuyente" required>
+                                    <option value="">Seleccione una opción</option>
+                                    <option value="ordinario">Contribuyente Ordinario</option>
+                                    <option value="especial">Contribuyente Especial (Agente de Retención)</option>
+                                    <option value="formal">Contribuyente Formal</option>
+                                </select>
+                            </div>
+
+                            <div class="campo">
+                                <label for="sector">Sector Económico *</label>
+                                <select id="sector" name="sector" required>
+                                    <option value="">Seleccione un sector</option>
+                                    <option value="alimentos">Alimentos y Bebidas</option>
+                                    <option value="manufactura">Manufactura e Industria</option>
+                                    <option value="comercio">Comercio al Mayor / Detal</option>
+                                    <option value="servicios">Servicios Corporativos</option>
+                                    <option value="logistica">Logística y Transporte</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <label for="direccionFiscal">Dirección Fiscal *</label>
+                            <input type="text" id="direccionFiscal" name="direccionFiscal" required minlength="10" placeholder="Avenida, edificio, zona industrial y ciudad">
+                        </div>
+                    </fieldset>
+
+                    <!-- Bloque 2: Contacto responsable -->
+                    <fieldset>
+                        <legend>Contacto de Compras / Administración</legend>
+
+                        <div class="fila-doble">
+                            <div class="campo">
+                                <label for="contactoNombre">Nombre y Apellido *</label>
+                                <input type="text" id="contactoNombre" name="contactoNombre" required minlength="3" placeholder="Persona responsable">
+                            </div>
+
+                            <div class="campo">
+                                <label for="cargo">Cargo *</label>
+                                <input type="text" id="cargo" name="cargo" required placeholder="Ej. Gerente de Compras">
+                            </div>
+                        </div>
+
+                        <div class="fila-doble">
+                            <div class="campo">
+                                <label for="correo">Correo Corporativo *</label>
+                                <input type="email" id="correo" name="correo" required placeholder="compras@empresa.com">
+                            </div>
+
+                            <div class="campo">
+                                <label for="telefono">Teléfono de Contacto *</label>
+                                <input type="tel" id="telefono" name="telefono" required pattern="[0-9+\-\s()]{10,20}" title="Ingrese un número telefónico válido" placeholder="+58 412-0000000">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Bloque 3: Condiciones del crédito -->
+                    <fieldset>
+                        <legend>Condiciones Solicitadas</legend>
+
+                        <div class="fila-doble">
+                            <div class="campo">
+                                <label for="montoCredito">Línea de Crédito Solicitada (USD) *</label>
+                                <input type="number" id="montoCredito" name="montoCredito" required min="500" max="100000" step="100" placeholder="Ej. 5000">
+                            </div>
+
+                            <div class="campo">
+                                <label for="plazo">Plazo de Pago Requerido *</label>
+                                <select id="plazo" name="plazo" required>
+                                    <option value="">Seleccione un plazo</option>
+                                    <option value="15">15 días continuos</option>
+                                    <option value="30">30 días continuos</option>
+                                    <option value="45">45 días continuos</option>
+                                    <option value="60">60 días continuos</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <label for="observaciones">Observaciones o Referencias Comerciales</label>
+                            <textarea id="observaciones" name="observaciones" rows="3" maxlength="400" placeholder="Indique brevemente sus principales rubros de compra o referencias bancarias/comerciales (opcional)"></textarea>
+                        </div>
+
+                        <div class="campo-check">
+                            <input type="checkbox" id="declaracion" name="declaracion" required>
+                            <label for="declaracion">Declaro que la información suministrada es verídica y autorizo su verificación administrativa. *</label>
+                        </div>
+                    </fieldset>
+
+                    <!-- Controles de envío -->
+                    <div class="acciones-formulario">
+                        <button type="submit" class="btn-primario">Enviar Solicitud</button>
+                        <button type="reset" class="btn-secundario">Limpiar Campos</button>
+                    </div>
+
+                    <!-- Mensaje de confirmación -->
+                    <div id="mensajeConfirmacion" class="mensaje-exito" hidden>
+                        Solicitud registrada correctamente. Nuestro departamento de crédito y cobranza responderá en un plazo máximo de 48 horas hábiles.
+                    </div>
+
+                </form>
+            </section>
+        </div>
+
+        <!-- Columna derecha -->
+        <aside>
+            <h3>Criterios de Aprobación</h3>
+            <p class="dato-contacto">
+                El comité de crédito evalúa cada solicitud con base en la solvencia fiscal,
+                antigüedad comercial y volumen estimado de procura.
+            </p>
+
+            <hr class="divisor-interno">
+
+            <h4>Tiempos de Respuesta</h4>
+            <ul class="lista-indicadores">
+                <li>Validación de RIF y recaudos: 24 horas</li>
+                <li>Aprobación de línea de crédito: 48 horas</li>
+                <li>Activación en sistema: Inmediata tras firma</li>
+            </ul>
+
+            <hr class="divisor-interno">
+
+            <h4>Accesos Directos</h4>
+            <ul class="lista-indicadores">
+                <li><a href="index.html" class="enlace-simple">Volver al Inicio</a></li>
+                <li><a href="proveedores.html" class="enlace-simple">Portal de Proveedores</a></li>
+                <li><a href="index.html#normativa" class="enlace-simple">Portales Fiscales</a></li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 Nexo Abastecimiento & Compras C.A. | RIF: J-40512890-4</p>
+        <p class="aviso-educativo">
+            Aviso: Este sitio web es un proyecto estrictamente académico desarrollado con fines educativos.
+            La empresa, los datos de contacto y el formulario son ficticios y no tienen validez comercial.
+        </p>
+        <p class="footer-enlace"><a href="index.html">Volver a la página principal</a></p>
+    </footer>
+
+    <!-- Validación visual de envío en local -->
+    <script>
+        const formulario = document.getElementById('formSolicitud');
+        const mensaje = document.getElementById('mensajeConfirmacion');
+
+        formulario.addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (formulario.checkValidity()) {
+                mensaje.hidden = false;
+                formulario.reset();
+            }
+        });
+    </script>
+
+</body>
+</html>
